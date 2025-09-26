@@ -9,8 +9,9 @@ export function Header() {
           <span className="font-headline text-2xl font-bold">Her Private World</span>
         </Link>
         <div className="flex items-center gap-4">
-          <Button variant="ghost">Log In</Button>
-          <Button style={{ backgroundColor: 'hsl(var(--primary))', color: 'hsl(var(--primary-foreground))' }}>Sign Up</Button>
+          <Button asChild>
+            <Link href="#pricing">Ver Planos</Link>
+          </Button>
         </div>
       </div>
     </header>
