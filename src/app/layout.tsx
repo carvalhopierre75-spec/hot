@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     title: "Her Private World",
     description: "Exclusive content, just for you.",
     images: [{
-      url: '/og-image.jpg', // Replace with a safe-for-work preview image
+      url: 'https://iili.io/JbwQ33x.jpg',
       width: 1200,
       height: 630,
       alt: 'Her Private World',
