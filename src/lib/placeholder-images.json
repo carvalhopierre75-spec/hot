@@ -1,3 +1,64 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero",
+      "description": "A woman looking over her shoulder.",
+      "imageUrl": "https://images.unsplash.com/photo-1609505848912-b7c3b8b4beda?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx3b21hbiUyMHBvcnRyYWl0fGVufDB8fHx8MTc1ODg2Nzc5Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "testimonial1",
+      "description": "A user's profile picture.",
+      "imageUrl": "https://images.unsplash.com/photo-1542596768-5d1d21f1cf98?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwZXJzb24lMjBzbWlsaW5nfGVufDB8fHx8MTc1ODkwMDczMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person smiling"
+    },
+    {
+      "id": "testimonial2",
+      "description": "A user's profile picture.",
+      "imageUrl": "https://images.unsplash.com/photo-1542596594-649edbc13630?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwZXJzb24lMjBoYXBweXxlbnwwfHx8fDE3NTg5MDMxNjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person happy"
+    },
+    {
+      "id": "testimonial3",
+      "description": "A user's profile picture.",
+      "imageUrl": "https://images.unsplash.com/photo-1693039537350-3bba6975add7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwZXJzb24lMjBmYWNlfGVufDB8fHx8MTc1ODgxODYyMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person face"
+    },
+    {
+      "id": "carousel1",
+      "description": "A blurred preview image from a gallery.",
+      "imageUrl": "https://images.unsplash.com/photo-1753181349720-7aac0fa5a73d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxpbnRpbWF0ZSUyMG1vbWVudHxlbnwwfHx8fDE3NTg5MjY3NDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "intimate moment"
+    },
+    {
+      "id": "carousel2",
+      "description": "A blurred preview image from a gallery.",
+      "imageUrl": "https://images.unsplash.com/photo-1652397902060-e4d1f6a9e469?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxib3Vkb2lyJTIwcGhvdG98ZW58MHx8fHwxNzU4OTI2NzQ5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "boudoir photo"
+    },
+    {
+      "id": "carousel3",
+      "description": "A blurred preview image from a gallery.",
+      "imageUrl": "https://images.unsplash.com/photo-1723109438560-d5cfab7db5ab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzZW5zdWFsJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzU4OTExMDc4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sensual portrait"
+    },
+    {
+      "id": "carousel4",
+      "description": "A blurred preview image from a gallery.",
+      "imageUrl": "https://images.unsplash.com/photo-1633872907288-626f275d845d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx3b21hbiUyMHNpbGhvdWV0dGV8ZW58MHx8fHwxNzU4ODY3NjIzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman silhouette"
+    },
+    {
+      "id": "carousel5",
+      "description": "A blurred preview image from a gallery.",
+      "imageUrl": "https://images.unsplash.com/photo-1624954046229-c7285581a431?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxhcnRpc3RpYyUyMG51ZGV8ZW58MHx8fHwxNzU4OTExMDc4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "artistic nude"
+    },
+    {
+      "id": "carousel6",
+      "description": "A blurred preview image from a gallery.",
+      "imageUrl": "https://images.unsplash.com/photo-1613591920383-2a6f7deedd0b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx3b21hbiUyMHBvc2luZ3xlbnwwfHx8fDE3NTg4NDQxOTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman posing"
+    }
+  ]
 }
