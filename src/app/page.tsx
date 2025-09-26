@@ -25,9 +25,9 @@ export default function Home() {
         <main className="flex-1">
           <Hero />
           <Tease />
+          <PreviewCarousel />
           <Pricing />
           <Testimonials />
-          <PreviewCarousel />
         </main>
         <Footer />
       </div>
