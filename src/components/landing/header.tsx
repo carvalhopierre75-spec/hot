@@ -10,7 +10,7 @@ export function Header() {
         </Link>
         <div className="flex items-center gap-4">
           <Button asChild>
-            <Link href="#pricing">Ver Planos</Link>
+            <Link href="#pricing">View Plans</Link>
           </Button>
         </div>
       </div>
