@@ -66,10 +66,10 @@ export function PreviewCarousel() {
                         src={image.imageUrl}
                         alt={image.description}
                         fill
-                        className="object-cover transition-all duration-300"
+                        className="object-cover"
                         data-ai-hint={image.imageHint}
                       />
-                       <div className="absolute inset-0 bg-black/20 flex items-center justify-center opacity-70 group-hover:opacity-100 transition-opacity">
+                       <div className="absolute inset-0 bg-black/20 flex items-center justify-center opacity-70">
                           <Lock className="h-12 w-12 text-white/80" />
                        </div>
                     </CardContent>
