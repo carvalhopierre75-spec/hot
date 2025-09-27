@@ -12,7 +12,7 @@ import {
   type CarouselApi,
 } from "@/components/ui/carousel";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
-import { EyeOff } from "lucide-react";
+import { Lock } from "lucide-react";
 
 export function PreviewCarousel() {
   const [api, setApi] = React.useState<CarouselApi>();
@@ -66,11 +66,11 @@ export function PreviewCarousel() {
                         src={image.imageUrl}
                         alt={image.description}
                         fill
-                        className="object-cover transition-all duration-300 blur-sm group-hover:blur-none"
+                        className="object-cover transition-all duration-300"
                         data-ai-hint={image.imageHint}
                       />
-                       <div className="absolute inset-0 bg-black/20 flex items-center justify-center">
-                          <EyeOff className="h-12 w-12 text-white/50" />
+                       <div className="absolute inset-0 bg-black/20 flex items-center justify-center opacity-70 group-hover:opacity-100 transition-opacity">
+                          <Lock className="h-12 w-12 text-white/80" />
                        </div>
                     </CardContent>
                   </Card>
