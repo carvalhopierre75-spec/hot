@@ -60,13 +60,13 @@ export function PreviewCarousel() {
             {carouselImages.map((image) => (
               <CarouselItem key={image.id} className="md:basis-1/2 lg:basis-1/3">
                 <div className="p-1">
-                  <Card className="overflow-hidden">
+                  <Card className="overflow-hidden group">
                     <CardContent className="relative flex aspect-[3/4] items-center justify-center p-0">
                       <Image
                         src={image.imageUrl}
                         alt={image.description}
                         fill
-                        className="object-cover transition-all duration-300 blur-md group-hover:blur-sm"
+                        className="object-cover transition-all duration-300 blur-sm group-hover:blur-none"
                         data-ai-hint={image.imageHint}
                       />
                        <div className="absolute inset-0 bg-black/20 flex items-center justify-center">
