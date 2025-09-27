@@ -9,7 +9,7 @@ const plans = [
     title: "Weekly Pass",
     price: "£6.99",
     period: "/ week",
-    benefits: ["Exclusive weekly clips", "Cancel anytime", "Basic gallery access"],
+    benefits: ["Exclusive weekly clips", "Cancel anytime", "Basic gallery access", "7-day money-back guarantee"],
     cta: "Start Weekly",
     recommended: false,
   },
@@ -17,7 +17,7 @@ const plans = [
     title: "Monthly Access",
     price: "£15",
     period: "/ month",
-    benefits: ["Everything in Weekly", "Members-only chat & updates", "High-res galleries"],
+    benefits: ["Everything in Weekly", "Members-only chat & updates", "High-res galleries", "7-day money-back guarantee"],
     cta: "Start Monthly",
     recommended: true,
   },
@@ -25,7 +25,7 @@ const plans = [
     title: "Yearly VIP",
     price: "£30",
     period: "/ year",
-    benefits: ["Everything in Monthly", "Behind-the-scenes content", "Personalized messages"],
+    benefits: ["Everything in Monthly", "Behind-the-scenes content", "Personalized messages", "7-day money-back guarantee"],
     cta: "Go Annual & Save",
     recommended: false,
   },
@@ -82,7 +82,7 @@ export function Pricing() {
           ))}
         </div>
         <p className="mt-8 text-center text-sm text-muted-foreground">
-          All plans auto-renew. Cancel anytime. Secure checkout.
+          All plans include a 7-day money-back guarantee, auto-renew, and can be canceled anytime. Secure checkout.
         </p>
       </div>
     </section>
