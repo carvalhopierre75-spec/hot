@@ -8,6 +8,7 @@ import { Tease } from "@/components/landing/tease";
 import { Pricing } from "@/components/landing/pricing";
 import { Testimonials } from "@/components/landing/testimonials";
 import { PreviewCarousel } from "@/components/landing/preview-carousel";
+import { Faq } from "@/components/landing/faq";
 import { Footer } from "@/components/landing/footer";
 
 export default function Home() {
@@ -28,6 +29,7 @@ export default function Home() {
           <PreviewCarousel />
           <Pricing />
           <Testimonials />
+          <Faq />
         </main>
         <Footer />
       </div>
