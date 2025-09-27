@@ -6,20 +6,20 @@ import { Star } from "lucide-react";
 
 const testimonials = [
   {
-    alias: "User_88",
-    comment: "Best content — worth every penny. The weekly drops are always high quality.",
+    alias: "Ricardo S.",
+    comment: "A qualidade do conteúdo é impressionante. Definitivamente superou minhas expectativas. Recomendo.",
     rating: 5,
     imageId: "testimonial1",
   },
   {
-    alias: "FanForLife",
-    comment: "So personal and real. It feels like a genuine connection, not just content.",
+    alias: "Jorge M.",
+    comment: "Sou membro há meses e a consistência é fantástica. O acesso exclusivo vale muito a pena.",
     rating: 5,
     imageId: "testimonial2",
   },
   {
-    alias: "AlexP",
-    comment: "Pure quality—intimate, real, and consistent. Love it!",
+    alias: "Carlos F.",
+    comment: "Finalmente um serviço que entrega o que promete. Conteúdo de primeira e total discrição. Excelente!",
     rating: 5,
     imageId: "testimonial3",
   },
