@@ -7,19 +7,19 @@ import { Star } from "lucide-react";
 const testimonials = [
   {
     alias: "Ricardo S.",
-    comment: "A qualidade do conteúdo é impressionante. Definitivamente superou minhas expectativas. Recomendo.",
+    comment: "The quality of the content is impressive. It definitely exceeded my expectations. Recommended.",
     rating: 5,
     imageId: "testimonial1",
   },
   {
     alias: "Jorge M.",
-    comment: "Sou membro há meses e a consistência é fantástica. O acesso exclusivo vale muito a pena.",
+    comment: "I've been a member for months and the consistency is fantastic. The exclusive access is well worth it.",
     rating: 5,
     imageId: "testimonial2",
   },
   {
     alias: "Carlos F.",
-    comment: "Finalmente um serviço que entrega o que promete. Conteúdo de primeira e total discrição. Excelente!",
+    comment: "Finally a service that delivers what it promises. First-class content and total discretion. Excellent!",
     rating: 5,
     imageId: "testimonial3",
   },
