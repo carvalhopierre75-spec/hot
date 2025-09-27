@@ -9,7 +9,7 @@ export default function PrivacyPolicyPage() {
           
           <h2 className="font-headline">1. Introduction</h2>
           <p>
-            Welcome to Her Private World. We are committed to protecting your privacy and ensuring that your personal data is handled in a safe and responsible manner. This Privacy Policy outlines how we collect, use, and protect your information.
+            Welcome to hot girls. We are committed to protecting your privacy and ensuring that your personal data is handled in a safe and responsible manner. This Privacy Policy outlines how we collect, use, and protect your information.
           </p>
 
           <h2 className="font-headline">2. Data We Collect</h2>

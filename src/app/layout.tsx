@@ -3,16 +3,16 @@ import { Toaster } from "@/components/ui/toaster";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Her Private World",
+  title: "hot girls",
   description: "Step into her private moments.",
   openGraph: {
-    title: "Her Private World",
+    title: "hot girls",
     description: "Exclusive content, just for you.",
     images: [{
       url: 'https://iili.io/JbwQ33x.jpg',
       width: 1200,
       height: 630,
-      alt: 'Her Private World',
+      alt: 'hot girls',
     }],
   }
 };

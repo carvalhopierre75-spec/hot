@@ -29,7 +29,7 @@ export function Hero() {
           </p>
           <div className="mt-8 flex flex-col gap-4 sm:flex-row">
             <Button size="lg" style={{ backgroundColor: 'hsl(var(--accent))', color: 'hsl(var(--accent-foreground))' }} className="font-bold" asChild>
-              <Link href="#pricing">Unlock Her World</Link>
+              <Link href="#pricing">Unlock Access</Link>
             </Button>
             <Button size="lg" variant="outline" className="border-accent text-accent backdrop-blur-sm" asChild>
               <Link href="#previews">Preview Clips</Link>

@@ -6,7 +6,7 @@ export function Header() {
     <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
       <div className="container relative flex h-14 max-w-screen-2xl items-center justify-center">
         <Link href="/" className="flex items-center space-x-2">
-          <span className="font-headline text-2xl font-bold">Her Private World</span>
+          <span className="font-headline text-2xl font-bold">hot girls</span>
         </Link>
         <div className="absolute right-4 flex items-center gap-4">
           <Button asChild>
