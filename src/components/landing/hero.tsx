@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 
@@ -27,9 +28,11 @@ export function Hero() {
             Exclusive clips, intimate moments, and behind-the-scenes access — curated for true fans.
           </p>
           <div className="mt-8 flex flex-col gap-4 sm:flex-row">
-            <Button size="lg" style={{ backgroundColor: 'hsl(var(--accent))', color: 'hsl(var(--accent-foreground))' }} className="font-bold">Unlock Her World</Button>
-            <Button size="lg" variant="outline" className="border-accent text-accent backdrop-blur-sm">
-              Preview Clips
+            <Button size="lg" style={{ backgroundColor: 'hsl(var(--accent))', color: 'hsl(var(--accent-foreground))' }} className="font-bold" asChild>
+              <Link href="#pricing">Unlock Her World</Link>
+            </Button>
+            <Button size="lg" variant="outline" className="border-accent text-accent backdrop-blur-sm" asChild>
+              <Link href="#previews">Preview Clips</Link>
             </Button>
           </div>
         </div>

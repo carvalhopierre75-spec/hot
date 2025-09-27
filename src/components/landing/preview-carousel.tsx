@@ -37,6 +37,7 @@ export function PreviewCarousel() {
 
   return (
     <section 
+      id="previews"
       className="py-16 sm:py-24 bg-background/50"
       onMouseEnter={() => setIsHovering(true)}
       onMouseLeave={() => setIsHovering(false)}
@@ -69,7 +70,7 @@ export function PreviewCarousel() {
                         className="object-cover blur-sm"
                         data-ai-hint={image.imageHint}
                       />
-                       <div className="absolute inset-0 bg-black/20 flex items-center justify-center opacity-70">
+                       <div className="absolute inset-0 bg-black/20 flex items-center justify-center">
                           <Lock className="h-12 w-12 text-white/80" />
                        </div>
                     </CardContent>
