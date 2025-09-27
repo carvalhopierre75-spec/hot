@@ -66,7 +66,7 @@ export function PreviewCarousel() {
                         src={image.imageUrl}
                         alt={image.description}
                         fill
-                        className="object-cover blur-md"
+                        className="object-cover blur-sm"
                         data-ai-hint={image.imageHint}
                       />
                        <div className="absolute inset-0 bg-black/20 flex items-center justify-center opacity-70">
