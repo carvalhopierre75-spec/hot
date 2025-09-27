@@ -3,6 +3,7 @@ import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle }
 import { Check } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { cn } from "@/lib/utils";
+import Link from "next/link";
 
 const plans = [
   {
@@ -12,6 +13,7 @@ const plans = [
     benefits: ["Exclusive weekly clips", "Cancel anytime", "Basic gallery access", "7-day money-back guarantee"],
     cta: "Start Weekly",
     recommended: false,
+    checkoutUrl: "https://emilia81862.gumroad.com/l/hsytjh?_gl=1*1kg3pa9*_ga*MTM5OTA5MTU4OS4xNzU4MjQ5Mjc0*_ga_6LJN6D94N6*czE3NTg5MzcxNDYkbzE3JGcxJHQxNzU4OTM3NjczJGoyNiRsMCRoMA..",
   },
   {
     title: "Monthly Access",
@@ -20,6 +22,7 @@ const plans = [
     benefits: ["Everything in Weekly", "Members-only chat & updates", "High-res galleries", "7-day money-back guarantee"],
     cta: "Start Monthly",
     recommended: true,
+    checkoutUrl: "https://emilia81862.gumroad.com/l/uamwz?_gl=1*v5ppo7*_ga*MTM5OTA5MTU4OS4xNzU4MjQ5Mjc0*_ga_6LJN6D94N6*czE3NTg5MzcxNDYkbzE3JGcxJHQxNzU4OTM3NjczJGoyNiRsMCRoMA..",
   },
   {
     title: "Yearly VIP",
@@ -28,6 +31,7 @@ const plans = [
     benefits: ["Everything in Monthly", "Behind-the-scenes content", "Personalized messages", "7-day money-back guarantee"],
     cta: "Go Annual & Save",
     recommended: false,
+    checkoutUrl: "https://emilia81862.gumroad.com/l/colwy?_gl=1*9ofbs*_ga*MTM5OTA5MTU4OS4xNzU4MjQ5Mjc0*_ga_6LJN6D94N6*czE3NTg5MzcxNDYkbzE3JGcxJHQxNzU4OTM3NjczJGoyNiRsMCRoMA..",
   },
 ];
 
@@ -68,6 +72,7 @@ export function Pricing() {
               </CardContent>
               <CardFooter>
                 <Button 
+                  asChild
                   className="w-full font-bold" 
                   size="lg" 
                   style={{
@@ -75,7 +80,9 @@ export function Pricing() {
                     color: plan.recommended ? 'hsl(var(--accent-foreground))' : 'hsl(var(--primary-foreground))',
                   }}
                 >
-                  {plan.cta}
+                  <Link href={plan.checkoutUrl}>
+                    {plan.cta}
+                  </Link>
                 </Button>
               </CardFooter>
             </Card>
